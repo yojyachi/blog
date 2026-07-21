@@ -68,7 +68,7 @@ function Home() {
             </div>
           ))}
         </div>
-      </section>
+      </Section>
 
       <section className="newsletter">
         <h2>Join the AURA list.</h2>

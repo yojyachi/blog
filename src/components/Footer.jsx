@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom'
-import { FiInstagram, FiTwitch, FiSend } from 'react-icons/fi'
 
 function Footer() {
   return (
@@ -20,9 +19,9 @@ function Footer() {
       <div>
         <h3>Follow</h3>
         <div className="social-links">
-          <a href="https://instagram.com" target="_blank" rel="noreferrer"><FiInstagram /></a>
-          <a href="https://tiktok.com" target="_blank" rel="noreferrer"><FiSend /></a>
-          <a href="https://www.twitch.tv" target="_blank" rel="noreferrer"><FiTwitch /></a>
+          <a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+          <a href="https://tiktok.com" target="_blank" rel="noreferrer">TikTok</a>
+          <a href="https://www.twitch.tv" target="_blank" rel="noreferrer">Twitch</a>
         </div>
       </div>
     </footer>

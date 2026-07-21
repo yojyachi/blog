@@ -1,5 +1,4 @@
 import { Link, NavLink } from 'react-router-dom'
-import { FiMenu } from 'react-icons/fi'
 import { useState } from 'react'
 
 const navLinks = [
@@ -18,7 +17,7 @@ function Navbar() {
         AURA.<span>MAGAZINE</span>
       </Link>
       <button className="menu-button" onClick={() => setMenuOpen((prev) => !prev)}>
-        <FiMenu />
+        ☰
       </button>
       <nav className={`nav-links ${menuOpen ? 'open' : ''}`}>
         {navLinks.map((link) => (
